@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &232035641490584131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8685471644804686088}
+  m_Layer: 0
+  m_Name: ArrowHolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8685471644804686088
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 232035641490584131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -0, y: 0, z: -0.65}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4135946650339340850}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+--- !u!1001 &4534963118334023129
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.48211628
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.48211628
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.48211628
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.57
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.23
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.11
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4683669308469848369, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 014eaf7c952621a439aeb2c0b4139532, type: 2}
+    - target: {fileID: -1990968323811559735, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e0c8da0791d5bed4dbc1228dd76b2baf, type: 2}
+    - target: {fileID: 919132149155446097, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      propertyPath: m_Name
+      value: ArrowHolder
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8685471644804686088}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+--- !u!4 &4135946650339340850 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fa448d03503332441bac5bc0058f6cf9, type: 3}
+  m_PrefabInstance: {fileID: 4534963118334023129}
+  m_PrefabAsset: {fileID: 0}
